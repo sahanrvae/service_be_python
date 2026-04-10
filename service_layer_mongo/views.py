@@ -1,3 +1,1 @@
-from django.shortcuts import render
-
-# Create your views here.
+"""Service-layer app does not expose HTTP views directly."""

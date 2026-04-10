@@ -1,0 +1,1 @@
+"""Signals reserved for lightweight synchronous hooks."""
